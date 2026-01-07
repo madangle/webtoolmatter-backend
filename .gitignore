@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.env
+
+# Django
+db.sqlite3
+media/
+static/
+
+# Pipenv
+.Pipfile.lock
+
+# OS
+.DS_Store
